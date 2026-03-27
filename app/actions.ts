@@ -44,7 +44,7 @@ export const signUpAction = async (formData: FormData) => {
   });
 
   if (error) {
-    return encodedRedirect("error", "/sign-up", "Sign up not implemented yet");
+    return encodedRedirect("error", "/sign-up", error!.message);
   }
 
   return redirect("/protected");
